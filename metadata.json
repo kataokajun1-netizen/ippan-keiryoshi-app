@@ -1,0 +1,8 @@
+{
+  "name": "Remix 一般計量士 合格ナビ",
+  "description": "国家資格「一般計量士」の試験ガイド、実力診断・教材提案、逆算スケジュール管理、類題つき4択問題演習をひとつにまとめた合格伴走Webアプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
