@@ -30,18 +30,9 @@
       content="一般計量士の過去問傾向を反映した全4科目216問の一問一答・基礎テーマ・逆算計画をまとめた無料試験対策Webアプリ。"
     />
 
-    <!-- SPA向け canonical / og:url 動的補完（独自ドメイン公開時は https://example.com/ を差し替え可） -->
-    <link rel="canonical" href="https://example.com/" id="canonical-link" />
-    <meta property="og:url" content="https://example.com/" id="og-url-meta" />
-    <script>
-      (function () {
-        var url = window.location.origin + window.location.pathname;
-        var canonical = document.getElementById('canonical-link');
-        var ogUrl = document.getElementById('og-url-meta');
-        if (canonical) canonical.setAttribute('href', url);
-        if (ogUrl) ogUrl.setAttribute('content', url);
-      })();
-    </script>
+    <!-- canonical / og:url（本番URL固定） -->
+    <link rel="canonical" href="https://ippan-keiryoshi-app.vercel.app/" />
+    <meta property="og:url" content="https://ippan-keiryoshi-app.vercel.app/" />
 
     <!-- 構造化データ（Schema.org JSON-LD） -->
     <script type="application/ld+json">
@@ -52,6 +43,7 @@
             "@type": "WebApplication",
             "name": "一般計量士 合格ナビ",
             "alternateName": "一般計量士 過去問傾向・一問一答 試験対策アプリ",
+            "url": "https://ippan-keiryoshi-app.vercel.app/",
             "applicationCategory": "EducationalApplication",
             "operatingSystem": "All",
             "inLanguage": "ja",
@@ -73,6 +65,7 @@
           {
             "@type": "Course",
             "name": "一般計量士 国家試験対策（全4科目）",
+            "url": "https://ippan-keiryoshi-app.vercel.app/",
             "description": "計量に関する基礎知識（一基）・計量器概論及び質量の計量（計質）・計量関係法規（法規）・計量管理概論（管理）の4科目を体系的に学習できるオンライン演習コース。",
             "inLanguage": "ja",
             "educationalLevel": "国家資格",

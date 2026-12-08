@@ -1,6 +1,5 @@
 # 一般計量士 合格ナビ - robots.txt
-# 公開後、Sitemap の https://example.com/ を実際の公開URLへ差し替えてください。
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://ippan-keiryoshi-app.vercel.app/sitemap.xml
