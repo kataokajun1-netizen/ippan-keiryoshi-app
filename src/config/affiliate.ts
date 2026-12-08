@@ -7,7 +7,7 @@
  * 2. 検索URLではなく特定の商品ページへ直接遷移させたい場合は、
  *    `MATERIAL_AMAZON_LINKS` の該当教材に `directUrl` を設定してください。
  */
-export const AMAZON_ASSOCIATE_TAG = 'your-tag-22';
+export const AMAZON_ASSOCIATE_TAG = 'keiryoshinavi-22';
 
 /**
  * 景品表示法（ステマ規制）および Amazonアソシエイト・プログラム運営規約に準拠した必須表記。
